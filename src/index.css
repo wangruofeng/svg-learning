@@ -1,0 +1,238 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.625rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ===== SVG 学习站点自定义样式 ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0e17;
+  color: #e2e8f0;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+/* 代码高亮 token 颜色 */
+.tok-tag { color: #7dd3fc; }
+.tok-attr { color: #c4b5fd; }
+.tok-str { color: #fcd34d; }
+.tok-com { color: #64748b; font-style: italic; }
+.tok-kw { color: #f0abfc; }
+.tok-num { color: #6ee7b7; }
+.tok-punct { color: #94a3b8; }
+
+/* 代码块 */
+.code-block {
+  background: #0d1321;
+  border: 1px solid #1e293b;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+.code-block pre {
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+}
+
+/* range slider */
+input[type="range"].lab-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 9999px;
+  background: #1e293b;
+  outline: none;
+  cursor: pointer;
+}
+input[type="range"].lab-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #818cf8;
+  border: 2px solid #0a0e17;
+  box-shadow: 0 0 0 1px #818cf8;
+  cursor: grab;
+}
+input[type="range"].lab-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #818cf8;
+  border: 2px solid #0a0e17;
+  box-shadow: 0 0 0 1px #818cf8;
+  cursor: grab;
+}
+
+/* 原生 select 深色 */
+select.lab-select {
+  background: #0d1321;
+  border: 1px solid #1e293b;
+  border-radius: 0.5rem;
+  color: #cbd5e1;
+  font-size: 0.8125rem;
+  padding: 0.375rem 0.625rem;
+  outline: none;
+  cursor: pointer;
+}
+select.lab-select:focus {
+  border-color: #6366f1;
+}
+
+/* color input */
+input[type="color"].lab-color {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 32px;
+  height: 24px;
+  border: 1px solid #334155;
+  border-radius: 0.375rem;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+input[type="color"].lab-color::-webkit-color-swatch-wrapper { padding: 2px; }
+input[type="color"].lab-color::-webkit-color-swatch { border: none; border-radius: 4px; }
+input[type="color"].lab-color::-moz-color-swatch { border: none; border-radius: 4px; }
+
+/* 侧边栏导航 */
+.nav-link {
+  display: block;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.8125rem;
+  color: #94a3b8;
+  transition: all 0.15s ease;
+  border-left: 2px solid transparent;
+}
+.nav-link:hover {
+  color: #e2e8f0;
+  background: rgba(99, 102, 241, 0.08);
+}
+.nav-link.active {
+  color: #a5b4fc;
+  background: rgba(99, 102, 241, 0.12);
+  border-left-color: #818cf8;
+}
+
+/* 细滚动条 */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+/* 棋盘格背景（表示透明区域） */
+.checkerboard {
+  background-image:
+    linear-gradient(45deg, #1a2233 25%, transparent 25%),
+    linear-gradient(-45deg, #1a2233 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1a2233 75%),
+    linear-gradient(-45deg, transparent 75%, #1a2233 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+  background-color: #111827;
+}
+
+/* 章节锚点偏移 */
+section.chapter {
+  scroll-margin-top: 5rem;
+}
+
+/* dashoffset 流动动画 */
+@keyframes dash-march {
+  to { stroke-dashoffset: -200; }
+}
+.dash-marching {
+  animation: dash-march 4s linear infinite;
+}
+
+/* SMIL 演示用 CSS 旋转 */
+@keyframes spin-360 {
+  to { transform: rotate(360deg); }
+}
+.css-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: spin-360 2s linear infinite;
+}
