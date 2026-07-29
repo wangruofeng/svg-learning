@@ -1,6 +1,6 @@
 # SVG 可视化互动学习指南
 
-在线地址：https://wangruofeng007.github.io/svg-learning/
+在线地址：[https://wangruofeng007.github.io/svg-learning/](https://blog.wangruofeng007.com/svg-learning/)
 
 一份系统、可交互的 SVG 学习指南：13 个章节从基础语法一路讲到生产实践，所有演示均为浏览器内真实渲染的 SVG，可实时交互调参。
 
