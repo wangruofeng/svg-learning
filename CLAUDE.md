@@ -30,5 +30,5 @@ npm run lint       # eslint
 ## 当前状态与下一步
 
 - 13 章全部上线，经 GitHub Actions（`.github/workflows/deploy.yml`）发布到 Pages，push main 即部署
-- 在线地址：https://wangruofeng007.github.io/svg-learning/ （自定义域名 blog.wangruofeng007.com）
+- 在线地址：https://wangruofeng.github.io/svg-learning/
 - 新增内容时：在 `src/sections/` 建组件 → Home.tsx 注册 NAV → README 章节列表同步
